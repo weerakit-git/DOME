@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+    <title>Dome Gallery — Vanilla</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <div id="root" class="sphere-root">
+          <main id="main" class="sphere-main">
+            <div class="stage">
+              <div id="sphere" class="sphere"></div>
+            </div>
+
+            <!-- vignette & blur overlays -->
+            <div class="overlay"></div>
+            <div class="overlay overlay--blur"></div>
+            <div class="edge-fade edge-fade--top"></div>
+            <div class="edge-fade edge-fade--bottom"></div>
+
+            <!-- viewer for enlarged image -->
+            <div class="viewer" id="viewer">
+              <div class="scrim" id="scrim"></div>
+              <div class="frame" id="frame"></div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
